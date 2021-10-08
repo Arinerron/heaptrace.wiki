@@ -32,7 +32,7 @@ TODO
 ./heaptrace --symbols 'malloc=libc+0x8b320' ./test
 ```
 
-### Example complex arithmetic
+### Example complex arithmetic expression
 ```
-./heaptrace --symbols 'malloc=libc+0x1234-0o32-0b11010+1337,realloc=bin+1234,calloc=91919191-bin-bin+bin,free=0'
+./heaptrace --symbols 'malloc=libc+0x1234-0o32-0b11010+1337,realloc=bin+1234,calloc=91919191-bin+bin,free=0'
 ```
