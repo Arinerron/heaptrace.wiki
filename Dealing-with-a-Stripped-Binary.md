@@ -34,5 +34,5 @@ TODO
 
 ### Example complex arithmetic expression
 ```
-./heaptrace --symbols 'malloc=libc+0x1234-0o32-0b11010+1337,realloc=bin+1234,calloc=91919191-bin+bin,free=0'
+./heaptrace --symbols 'malloc=libc+0x123-0o32-0b11010+13,realloc=bin+1234,calloc=91919191-bin+bin,free=0'
 ```
