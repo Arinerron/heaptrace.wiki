@@ -17,17 +17,17 @@ The symbol value expression may contain decimal integers (base 10), hexadecimal 
 TODO
 
 ## Examples
-### Statically linked, PIE, stripped (malloc and free only)
+### Statically linked, PIE, stripped ELF (malloc and free only)
 ```
 ./heaptrace --symbols 'malloc=bin+0x18b7,free=bin+0x19f8' ./test
 ```
 
-### Statically linked, no PIE, stripped (malloc and free only)
+### Statically linked, no PIE, stripped ELF (malloc and free only)
 ```
 ./heaptrace --symbols 'malloc=0x4018b7,free=0x4019f8' ./test
 ```
 
-### Dynamically linked, stripped (malloc only)
+### Dynamically linked, stripped glibc (malloc only)
 ```
 ./heaptrace --symbols 'malloc=libc+0x8b320' ./test
 ```
