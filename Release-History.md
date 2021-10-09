@@ -1,7 +1,7 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.1
-### 2.1.1 - 10/09/2021
+### 2.1.1 - 10/09/2021 (latest)
 
 * major stability updates
 
