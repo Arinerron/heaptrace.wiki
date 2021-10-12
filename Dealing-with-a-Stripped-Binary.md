@@ -1,4 +1,4 @@
-heaptrace can debug a stripped binary, regardless of whether it's dynamically linked with ASLR or statically linked with PIE. heaptrace provides the argument `-s`/`--symbols` to allow users to specify where `malloc`, `free`, `realloc`, and `calloc` are in the binary.
+heaptrace can debug a stripped ELF64, regardless of whether it's dynamically linked with ASLR or statically linked with PIE. In some cases, heaptrace can identify glibc function signatures in stripped binaries. But often it is not able to find the function addresses it needs. In those cases, users need to provide the addresses using the argument `-s`/`--symbols`.
 
 If the binary is not stripped and heaptrace was able to resolve the symbols, users can still override the symbols with the argument.
 
