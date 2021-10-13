@@ -4,8 +4,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 ### 2.2.0 - 10/12/2021 (latest)
 
 * adds a function identification feature that looks for heap function signatures in stripped binaries
-* fix SIGSEGV when reallocarray was passed a pointer to an untracked chunk
-
+* fixes SIGSEGV when reallocarray was passed a pointer to an untracked chunk
 
 ### 2.1.1 - 10/09/2021
 
