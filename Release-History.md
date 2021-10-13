@@ -1,9 +1,15 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.1
-### 2.1.1 - 10/09/2021 (latest)
+### 2.2.0 - 10/12/2021 (latest)
 
-* major stability updates
+* adds a function identification feature that looks for heap function signatures in stripped binaries
+* fix SIGSEGV when reallocarray was passed a pointer to an untracked chunk
+
+
+### 2.1.1 - 10/09/2021
+
+* major stability and performance updates
 
 ### 2.1.0 - 10/08/2021
 
