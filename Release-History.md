@@ -1,7 +1,15 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.1
-### 2.2.0 - 10/12/2021 (latest)
+### 2.2.1 - 10/13/2021 (latest)
+
+* [now show heap function caller if `--verbose` is enabled](https://github.com/Arinerron/heaptrace/issues/45)
+* [add support for `--break segfault` and `--break main`](https://github.com/Arinerron/heaptrace/issues/46)
+* now warns when `reallocarray` overflows
+* now warns when the target segfaults or abort()s
+* adds stability improvements
+
+### 2.2.0 - 10/12/2021
 
 * adds a function identification feature that looks for heap function signatures in stripped binaries
 * fixes SIGSEGV when reallocarray was passed a pointer to an untracked chunk
