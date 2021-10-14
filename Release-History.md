@@ -1,6 +1,6 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
-## 2.1
+## 2.2
 ### 2.2.2 - 10/14/2021 (latest)
 
 * [add support for `--follow-fork`/`-follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
@@ -19,6 +19,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 * add a function identification feature that looks for heap function signatures in stripped binaries
 * fix SIGSEGV when reallocarray was passed a pointer to an untracked chunk
 
+## 2.1
 ### 2.1.1 - 10/09/2021
 
 * major stability and performance updates
