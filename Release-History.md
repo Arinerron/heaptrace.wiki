@@ -3,21 +3,21 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 ## 2.1
 ### 2.2.2 - 10/14/2021 (latest)
 
-* [Add support for `--follow-fork`/`-follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
-* Detect calls to `exec()` and warn user
+* [add support for `--follow-fork`/`-follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
+* detect calls to `exec()` and warn user
 
 ### 2.2.1 - 10/13/2021
 
-* [now show heap function caller if `--verbose` is enabled](https://github.com/Arinerron/heaptrace/issues/45)
+* [show heap function caller if `--verbose` is enabled](https://github.com/Arinerron/heaptrace/issues/45)
 * [add support for `--break segfault` and `--break main`](https://github.com/Arinerron/heaptrace/issues/46)
-* now warns when `reallocarray` overflows
-* now warns when the target segfaults or `abort()`s
-* adds stability improvements
+* warn when `reallocarray` overflows
+* warn when the target segfaults or `abort()`s
+* minor stability improvements and perf improvements
 
 ### 2.2.0 - 10/12/2021
 
-* adds a function identification feature that looks for heap function signatures in stripped binaries
-* fixes SIGSEGV when reallocarray was passed a pointer to an untracked chunk
+* add a function identification feature that looks for heap function signatures in stripped binaries
+* fix SIGSEGV when reallocarray was passed a pointer to an untracked chunk
 
 ### 2.1.1 - 10/09/2021
 
@@ -25,7 +25,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 
 ### 2.1.0 - 10/08/2021
 
-* adds support for `calloc`, `realloc`, and `reallocarray`
+* add support for `calloc`, `realloc`, and `reallocarray`
 
 ## 2.0
 
