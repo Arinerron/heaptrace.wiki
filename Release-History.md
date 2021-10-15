@@ -8,7 +8,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 
 ### 2.2.2 - 10/14/2021
 
-* [add support for `--follow-fork`/`-follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
+* [add support for `--follow-fork`/`--follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
 * detect calls to `exec()` and warn user
 
 ### 2.2.1 - 10/13/2021
