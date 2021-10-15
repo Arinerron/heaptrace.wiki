@@ -1,7 +1,12 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.2 - 10/14/2021 (latest)
+### 2.2.3 - 10/14/2021 (latest)
+
+* fix reallocarray symbol being mapped to realloc (thank you @mysterywave)
+* fix global oid not updating & sometimes causing a breakpoint to be triggered when oid=0 (thank you @mysterywave)
+
+### 2.2.2 - 10/14/2021
 
 * [add support for `--follow-fork`/`-follow`/`-F` to make heaptrace follow children on `fork()`/`vfork()`/`clone()`](https://github.com/Arinerron/heaptrace/issues/7)
 * detect calls to `exec()` and warn user
