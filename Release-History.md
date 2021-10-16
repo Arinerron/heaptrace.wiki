@@ -1,7 +1,14 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.3 - 10/14/2021 (latest)
+### 2.2.4 - 10/15/2021 (latest)
+
+* [major stability improvement: now tracking heap func calls from libc, e.g. if `malloc()` were called by `strdup()`](https://github.com/Arinerron/heaptrace/issues/59)
+* [add support for function signature detection in libc binaries](https://github.com/Arinerron/heaptrace/issues/59)
+* add `--gdb-path`/`-G` option to specify the path to gdb](https://github.com/Arinerron/heaptrace/issues/57)
+* [minimized number of memory leaks](https://github.com/Arinerron/heaptrace/issues/42)
+
+### 2.2.3 - 10/14/2021
 
 * fix reallocarray symbol being mapped to realloc (thank you @mysterywave)
 * fix global oid not updating & sometimes causing a breakpoint to be triggered when oid=0 (thank you @mysterywave)
