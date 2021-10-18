@@ -1,7 +1,14 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.4 - 10/15/2021 (latest)
+### 2.2.5 - 10/17/2021 (latest)
+
+* add support for `-p`/`--attach`/`--pid` to attach to an already-running process.
+* fix `fork()`/`vfork()`/`clone()` behavior
+* improve colors/logging
+* add help menu
+
+### 2.2.4 - 10/15/2021
 
 * [major stability improvement: now tracking heap func calls from libc, e.g. if `malloc()` were called by `strdup()`](https://github.com/Arinerron/heaptrace/issues/59)
 * [add support for function signature detection in libc binaries](https://github.com/Arinerron/heaptrace/issues/59)
