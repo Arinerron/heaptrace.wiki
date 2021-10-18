@@ -1,7 +1,12 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.5 - 10/17/2021 (latest)
+### 2.2.6 - 10/17/2021 (latest)
+
+* [fix /proc/pid/maps parsing code on Ubuntu](https://github.com/Arinerron/heaptrace/issues/61)
+* improve menu format
+
+### 2.2.5 - 10/17/2021
 
 * add support for `-p`/`--attach`/`--pid` to attach to an already-running process.
 * fix `fork()`/`vfork()`/`clone()` behavior
