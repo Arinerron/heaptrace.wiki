@@ -12,10 +12,6 @@ The symbol value expression may contain decimal integers (base 10), hexadecimal 
 * The `libc` variable is the base of the glibc library at runtime. This is useful for specifying function offsets in glibc if the shared library's binary is stripped.
 * The `bin` variable is the base of the ELF binary at runtime. This is useful in case PIE randomizes the position of the binary.
 
-## How to Find Function Offsets
-
-TODO
-
 ## Examples
 ### Statically linked, PIE, stripped ELF (malloc and free only)
 ```
