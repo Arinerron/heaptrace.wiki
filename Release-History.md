@@ -1,7 +1,14 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.6 - 10/17/2021 (latest)
+### 2.2.7 - 10/24/2021 (latest)
+
+* major improvements to logging format
+* add partial suport for `$NO_COLOR`
+* add new `--break` syntax (TODO document)
+* add support for memory leak detection again
+
+### 2.2.6 - 10/17/2021
 
 * [fix /proc/pid/maps parsing code on Ubuntu](https://github.com/Arinerron/heaptrace/issues/61)
 * improve menu format
