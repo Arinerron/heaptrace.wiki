@@ -15,8 +15,10 @@ Use `--break` (`-b`) or `--break-after` (`-B`) with a required argument in the f
 * `address=bin+0x1234:10` - breaks when address has equaled binary base + 0x1234, 10 times
 * `address=libc+0x1337:2` - breaks when address has equaled libc base + 0x1337, 2 times
 * `address=get_input+0x34` - breaks when address equals symbol `get_input` + 0x34
-* `segfault` - breaks if the process segfaults (you can also use `abort`, `sigsegv`)
-* `main` - breaks at _entry (you can also use `_entry`, `entry`, and `start`)
+* `address=0x123 AND address=0x456:2` - breaks when address equaled 0x123 at least once, and address has equaled 0x456 at least twice (you can also use `and`, `&&`)
+* `address=0x123 OR address=0x456:2 OR oid=3` - breaks if any of the conditions evaluate to true. Note that this is equivalent to using multiple `--break`/`--break-after` arguments
+* `segfault` - breaks if the process segfaults. You can also use `abort`, `sigsegv`, `segv`
+* `main` - breaks at _entry. You can also use `_entry`, `entry`, and `start`
 
 Whitespace (` \t\n`) is ignored.
 
