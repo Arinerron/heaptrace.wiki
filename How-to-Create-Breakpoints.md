@@ -22,6 +22,6 @@ Use `--break` (`-b`) or `--break-after` (`-B`) with a required argument in the f
 * `segfault` - breaks if the process segfaults. You can also use `abort`, `sigsegv`, `segv`
 * `main` - breaks at _entry. You can also use `_entry`, `entry`, and `start`
 
-Whitespace (` \t\n`) is ignored.
+Whitespace (` \t\n`) is ignored when not separating tokens.
 
 When specifying operation IDs, using `--break-after` (`-B`) will launch gdb after the heap operation function returns only. Using `--break` (`-b`) will launch gdb at the start of the heap operation function. Both arguments are equivalent for all of the other options.
