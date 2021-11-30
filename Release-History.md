@@ -1,7 +1,13 @@
 This file only includes changes that are noticeable to the end-user (i.e. no refactoring, code improvements, etc).
 
 ## 2.2
-### 2.2.7 - 10/24/2021 (latest)
+### 2.2.8 - 11/30/2021 (latest)
+
+* misc bug fixes
+* [add support for `--width`](https://github.com/Arinerron/heaptrace/issues/69)
+* add more operators for `--break` such as `AND`, `OR`
+
+### 2.2.7 - 10/24/2021
 
 * major improvements to logging format
 * add partial suport for `$NO_COLOR`
