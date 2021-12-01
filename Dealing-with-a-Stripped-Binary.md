@@ -1,6 +1,6 @@
-heaptrace can debug a stripped ELF64, regardless of whether it's dynamically linked with ASLR or statically linked with PIE. In some cases, heaptrace can identify glibc function signatures in stripped binaries. But often it is not able to find the function addresses it needs. In those cases, users need to provide the addresses using the argument `-s`/`--symbols`.
+heaptrace can debug a stripped ELF64, regardless of whether it's dynamically linked with ASLR or statically linked with PIE. In most cases, heaptrace can identify glibc function signatures in stripped binaries.
 
-If the binary is not stripped and heaptrace was able to resolve the symbols, users can still override the symbols with the argument.
+But, if it is not able to find the function addresses, users need to provide the addresses using the argument `-s`/`--symbols`. Users can also use this argument to override symbols.
 
 ## Argument Format
 
