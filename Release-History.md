@@ -11,7 +11,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 
 * major improvements to logging format
 * add partial suport for `$NO_COLOR`
-* add new `--break` syntax (TODO document)
+* add new `--break` syntax
 * add support for memory leak detection again
 
 ### 2.2.6 - 10/17/2021
