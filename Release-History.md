@@ -6,6 +6,7 @@ This file only includes changes that are noticeable to the end-user (i.e. no ref
 * misc bug fixes
 * [add support for `--width`](https://github.com/Arinerron/heaptrace/issues/69)
 * add more operators for `--break` such as `AND`, `OR`
+* add a man page (`heaptrace(1)`)
 
 ### 2.2.7 - 10/24/2021
 
